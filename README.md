@@ -21,6 +21,8 @@ real.
   profile and doesn't verify the account.
 - The sign-up, sign-in and log-out messages never show, so a wrong password looks like nothing
   happened. Only the verification page says whether it worked.
+- The page check only looks for a cookie called `token`. It doesn't check that the token is
+  valid.
 - There's no password reset page. Only the email code for it exists.
 - The home page is still the Next.js starter page.
 
